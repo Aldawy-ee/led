@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>نظام محاكاة الإدارة الحرارية لوحدات LED COB</title>
-  <!-- Cairo & Tajawal Google Fonts -->
+  <!-- Cairo & Tajawal Bold Google Fonts (700, 800, 900) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@700;800;900&display=swap" rel="stylesheet" />
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -24,6 +24,7 @@
   <style>
     body {
       font-family: 'Cairo', 'Tajawal', sans-serif;
+      font-weight: 700;
       background-color: #f8fafc;
       color: #0f172a;
       overflow-x: hidden;
@@ -58,15 +59,15 @@
       -webkit-appearance: none;
       appearance: none;
       background: #e2e8f0;
-      height: 6px;
+      height: 7px;
       border-radius: 999px;
       outline: none;
     }
     input[type="range"].exec-range::-webkit-slider-thumb {
       -webkit-appearance: none;
       appearance: none;
-      width: 18px;
-      height: 18px;
+      width: 19px;
+      height: 19px;
       border-radius: 50%;
       background: #0f172a;
       border: 2px solid #ffffff;
@@ -80,15 +81,15 @@
     }
   </style>
 </head>
-<body class="studio-bg min-h-screen antialiased selection:bg-sky-100 selection:text-sky-900">
+<body class="studio-bg min-h-screen antialiased font-bold selection:bg-sky-100 selection:text-sky-900">
 
   <!-- =================================================================== -->
   <!-- TOP EXECUTIVE HEADER                                                -->
   <!-- =================================================================== -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b-2 border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-4">
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-slate-900 flex items-center justify-center shadow-sm shrink-0">
+        <div class="w-11 h-11 rounded-xl bg-slate-900 flex items-center justify-center shadow-sm shrink-0">
           <!-- Minimalist COB LED Technical Icon -->
           <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none">
             <rect x="3" y="3" width="18" height="18" rx="3" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
@@ -98,17 +99,18 @@
           </svg>
         </div>
         <div>
-          <h1 class="text-sm sm:text-lg font-extrabold text-slate-900 leading-tight">نظام محاكاة الإدارة الحرارية لوحدات LED COB</h1>
-          <p class="text-[11px] sm:text-xs text-slate-500 font-semibold">تحليل هندسي لطرق التركيب وتشتيت الحرارة عبر القواعد المعدنية</p>
+          <h1 class="text-sm sm:text-xl font-black text-slate-900 leading-tight">نظام محاكاة الإدارة الحرارية لوحدات LED COB</h1>
+          <p class="text-[11px] sm:text-xs text-slate-600 font-extrabold">تحليل هندسي لطرق التركيب وتشتيت الحرارة عبر القواعد المعدنية</p>
         </div>
       </div>
 
-      <nav class="hidden lg:flex items-center gap-1 text-xs font-bold text-slate-600">
-        <a href="#simulation" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">المحاكاة التفاعلية</a>
-        <a href="#cooling-principle" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">قاعدة التبريد الأساسية</a>
-        <a href="#thermal-paste" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">المعجون الحراري</a>
-        <a href="#materials" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">الألومنيوم والصاج</a>
-        <a href="#executive-table" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">المقارنة التنفيذية</a>
+      <nav class="hidden lg:flex items-center gap-1 text-xs font-extrabold text-slate-700">
+        <a href="#simulation" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-950 transition">المحاكاة التفاعلية</a>
+        <a href="#cooling-principle" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-950 transition">قاعدة التبريد الأساسية</a>
+        <a href="#thermal-paste" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-950 transition">المعجون الحراري</a>
+        <a href="#materials" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-950 transition">الألومنيوم والصاج</a>
+        <a href="#component-quality" class="px-3 py-2 rounded-lg hover:bg-amber-50 hover:text-amber-800 transition">جودة المكونات</a>
+        <a href="#executive-table" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-950 transition">المقارنة التنفيذية</a>
       </nav>
     </div>
   </header>
@@ -122,39 +124,39 @@
       <!-- 4-Tab Mode Selector Bar -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" id="modeSelector">
         <!-- Mode 1 -->
-        <button data-mode="elevated" class="mode-btn exec-card rounded-2xl p-3.5 text-right transition-all hover:border-red-300">
+        <button data-mode="elevated" class="mode-btn exec-card rounded-2xl p-4 text-right transition-all hover:border-red-300">
           <div class="flex items-center justify-between gap-2 mb-1.5">
-            <span class="text-xs font-bold text-slate-500">الحالة 1</span>
-            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200">✕ غير مناسب</span>
+            <span class="text-xs font-extrabold text-slate-600">الحالة 1</span>
+            <span class="text-[11px] font-black px-2.5 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200">✕ غير مناسب</span>
           </div>
-          <div class="font-bold text-sm text-slate-900">التركيب المرتفع (وجود فراغ هواء)</div>
+          <div class="font-black text-sm sm:text-[15px] text-slate-900">التركيب المرتفع (وجود فراغ هواء)</div>
         </button>
 
         <!-- Mode 2 -->
-        <button data-mode="direct" class="mode-btn exec-card rounded-2xl p-3.5 text-right transition-all hover:border-amber-300">
+        <button data-mode="direct" class="mode-btn exec-card rounded-2xl p-4 text-right transition-all hover:border-amber-300">
           <div class="flex items-center justify-between gap-2 mb-1.5">
-            <span class="text-xs font-bold text-slate-500">الحالة 2</span>
-            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200">▲ أداء متوسط</span>
+            <span class="text-xs font-extrabold text-slate-600">الحالة 2</span>
+            <span class="text-[11px] font-black px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200">▲ أداء متوسط</span>
           </div>
-          <div class="font-bold text-sm text-slate-900">التركيب المباشر بدون معجون حراري</div>
+          <div class="font-black text-sm sm:text-[15px] text-slate-900">التركيب المباشر بدون معجون حراري</div>
         </button>
 
         <!-- Mode 3 -->
-        <button data-mode="optimal" class="mode-btn exec-card rounded-2xl p-3.5 text-right transition-all hover:border-emerald-300">
+        <button data-mode="optimal" class="mode-btn exec-card rounded-2xl p-4 text-right transition-all hover:border-emerald-300">
           <div class="flex items-center justify-between gap-2 mb-1.5">
-            <span class="text-xs font-bold text-slate-500">الحالة 3</span>
-            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">✓ الأداء المثالي</span>
+            <span class="text-xs font-extrabold text-slate-600">الحالة 3</span>
+            <span class="text-[11px] font-black px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">✓ الأداء المثالي</span>
           </div>
-          <div class="font-bold text-sm text-slate-900">التركيب المباشر مع المعجون الحراري</div>
+          <div class="font-black text-sm sm:text-[15px] text-slate-900">التركيب المباشر مع المعجون الحراري</div>
         </button>
 
         <!-- Mode 4 -->
-        <button data-mode="compare" class="mode-btn exec-card rounded-2xl p-3.5 text-right transition-all hover:border-sky-300">
+        <button data-mode="compare" class="mode-btn exec-card rounded-2xl p-4 text-right transition-all hover:border-sky-300">
           <div class="flex items-center justify-between gap-2 mb-1.5">
-            <span class="text-xs font-bold text-slate-500">الحالة 4</span>
-            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200">عرض متزامن</span>
+            <span class="text-xs font-extrabold text-slate-600">الحالة 4</span>
+            <span class="text-[11px] font-black px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200">عرض متزامن</span>
           </div>
-          <div class="font-bold text-sm text-slate-900">مقارنة الحالات الثلاث</div>
+          <div class="font-black text-sm sm:text-[15px] text-slate-900">مقارنة الحالات الثلاث</div>
         </button>
       </div>
 
@@ -164,36 +166,36 @@
         <!-- Engineering Viewport Card (8 cols) -->
         <div class="lg:col-span-8 exec-card rounded-2xl p-4 flex flex-col gap-3.5">
           <!-- Live Interactive Control Bar -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-100">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b-2 border-slate-100">
             <!-- Metal Substrate Selector -->
             <div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl border border-slate-200">
-              <button id="btnAluminum" class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-slate-900 text-white shadow-sm">
+              <button id="btnAluminum" class="px-3.5 py-1.5 rounded-lg text-xs font-black transition-all bg-slate-900 text-white shadow-sm">
                 الألومنيوم (205 W/m·K)
               </button>
-              <button id="btnSaj" class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-600 hover:text-slate-900">
+              <button id="btnSaj" class="px-3.5 py-1.5 rounded-lg text-xs font-black transition-all text-slate-700 hover:text-slate-950">
                 الصاج الحديدي (50 W/m·K)
               </button>
             </div>
 
             <!-- Power / Load Intensity Control -->
             <div class="flex items-center gap-2.5 bg-slate-50 px-3 py-1.5 rounded-xl border border-slate-200">
-              <label for="powerSlider" class="text-[11px] font-bold text-slate-600 whitespace-nowrap">قدرة التشغيل:</label>
+              <label for="powerSlider" class="text-xs font-extrabold text-slate-700 whitespace-nowrap">قدرة التشغيل:</label>
               <input id="powerSlider" type="range" min="50" max="100" step="5" value="100" class="exec-range w-20 sm:w-24" />
-              <span id="powerValue" class="text-xs font-extrabold text-slate-900 tabular-nums w-9 text-left">100%</span>
+              <span id="powerValue" class="text-xs font-black text-slate-900 tabular-nums w-10 text-left">100%</span>
             </div>
 
             <!-- Microscope & Play/Pause -->
             <div class="flex items-center gap-2">
-              <button id="btnMicroscope" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 hover:border-slate-300 transition">
-                <svg class="w-4 h-4 text-sky-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <button id="btnMicroscope" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold border-2 border-slate-200 bg-white text-slate-800 hover:bg-slate-50 hover:border-slate-300 transition">
+                <svg class="w-4 h-4 text-sky-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                   <circle cx="11" cy="11" r="7"/>
                   <path d="m21 21-4.35-4.35M11 8v6M8 11h6"/>
                 </svg>
                 <span>عرض المقطع الميكروسكوبي</span>
-                <span id="microDot" class="w-2 h-2 rounded-full bg-slate-300"></span>
+                <span id="microDot" class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
               </button>
 
-              <button id="btnPlayPause" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition" title="تشغيل / إيقاف مؤقت">
+              <button id="btnPlayPause" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold border-2 border-slate-200 bg-white text-slate-800 hover:bg-slate-50 transition" title="تشغيل / إيقاف مؤقت">
                 <span id="playPauseIcon">⏸</span>
                 <span id="playPauseText">إيقاف مؤقت</span>
               </button>
@@ -203,29 +205,29 @@
           <!-- High-Contrast Technical Viewport -->
           <div class="relative rounded-xl overflow-hidden bg-slate-950 border border-slate-800 flex-1 min-h-[360px] sm:min-h-[410px]">
             <!-- Status Badge -->
-            <div id="viewportStatus" class="absolute top-3 right-3 z-10 px-3 py-1 rounded-lg text-xs font-bold border backdrop-blur-md"></div>
+            <div id="viewportStatus" class="absolute top-3 right-3 z-10 px-3 py-1.5 rounded-lg text-xs font-black border backdrop-blur-md"></div>
 
             <!-- Substrate Indicator -->
-            <div id="viewportMaterial" class="absolute top-3 left-3 z-10 px-3 py-1 rounded-lg text-xs font-semibold bg-slate-900/85 border border-slate-700 text-slate-200 backdrop-blur-md">
+            <div id="viewportMaterial" class="absolute top-3 left-3 z-10 px-3 py-1.5 rounded-lg text-xs font-extrabold bg-slate-900/90 border border-slate-700 text-slate-100 backdrop-blur-md">
               اللوح المعدني: الألومنيوم (205 W/m·K)
             </div>
 
             <!-- Prominent On-Canvas Engineering Note for Mode 1 -->
-            <div id="mode1Note" class="hidden absolute bottom-3 right-3 left-3 sm:left-auto sm:max-w-md z-10 px-3.5 py-2 rounded-xl bg-red-950/90 border border-red-500/70 text-red-100 text-xs font-bold shadow-lg backdrop-blur-md flex items-center gap-2">
-              <span class="w-5 h-5 rounded-full bg-red-500 text-white flex items-center justify-center text-[11px] shrink-0">!</span>
+            <div id="mode1Note" class="hidden absolute bottom-3 right-3 left-3 sm:left-auto sm:max-w-md z-10 px-3.5 py-2.5 rounded-xl bg-red-950/95 border-2 border-red-500/80 text-red-50 text-xs sm:text-[13px] font-black shadow-lg backdrop-blur-md flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-red-500 text-white flex items-center justify-center text-xs font-black shrink-0">!</span>
               <span>الهواء عازل حراري لا يبرّد الشريحة؛ غياب التلامس يمنع نزول الحرارة إلى المعدن.</span>
             </div>
 
             <canvas id="simCanvas" class="h-[360px] sm:h-[410px] w-full"></canvas>
 
             <!-- Microscopic Cross-Section Inset -->
-            <div id="microOverlay" class="hidden absolute bottom-3 left-3 z-20 w-64 sm:w-72 rounded-xl bg-slate-950/95 border border-sky-400/60 shadow-2xl p-3 backdrop-blur-md">
+            <div id="microOverlay" class="hidden absolute bottom-3 left-3 z-20 w-64 sm:w-72 rounded-xl bg-slate-950/95 border-2 border-sky-400/70 shadow-2xl p-3 backdrop-blur-md">
               <div class="flex items-center justify-between mb-1.5">
-                <span class="text-[11px] font-bold text-sky-300">المقطع الميكروسكوبي لسطح التلامس (x200)</span>
-                <button id="btnCloseMicro" class="text-[11px] text-slate-400 hover:text-white px-1.5 py-0.5 rounded bg-slate-800">✕</button>
+                <span class="text-[11px] font-black text-sky-300">المقطع الميكروسكوبي لسطح التلامس (x200)</span>
+                <button id="btnCloseMicro" class="text-[11px] font-black text-slate-300 hover:text-white px-1.5 py-0.5 rounded bg-slate-800">✕</button>
               </div>
               <canvas id="microCanvas" class="h-24 w-full rounded-lg bg-slate-900 border border-slate-800"></canvas>
-              <p id="microCaption" class="text-[11px] text-slate-300 mt-1.5 leading-snug"></p>
+              <p id="microCaption" class="text-[11px] font-extrabold text-slate-200 mt-1.5 leading-snug"></p>
             </div>
           </div>
         </div>
@@ -234,15 +236,15 @@
         <div class="lg:col-span-4 exec-card rounded-2xl p-5 flex flex-col justify-between gap-4">
           <!-- Animated Digital Thermometer -->
           <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <h2 class="text-sm font-bold text-slate-900">مؤشر حرارة الشريحة الإلكترونية (Tj)</h2>
-              <span id="tempZoneBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">منطقة آمنة</span>
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm sm:text-[15px] font-black text-slate-900">مؤشر حرارة الشريحة الإلكترونية (Tj)</h2>
+              <span id="tempZoneBadge" class="text-[11px] font-black px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">منطقة آمنة</span>
             </div>
 
-            <div class="flex items-end justify-between bg-slate-50 rounded-xl p-4 border border-slate-200/80">
+            <div class="flex items-end justify-between bg-slate-50 rounded-xl p-4 border-2 border-slate-200/80">
               <div>
-                <div id="tempReadout" class="text-4xl font-extrabold tracking-tight tabular-nums text-emerald-600">43°C</div>
-                <div class="text-[11px] text-slate-500 mt-1 font-semibold">درجة الحرارة المستقرة للشريحة</div>
+                <div id="tempReadout" class="text-5xl font-black tracking-tight tabular-nums text-emerald-600">43°C</div>
+                <div class="text-xs text-slate-600 mt-1 font-extrabold">درجة الحرارة المستقرة للشريحة</div>
               </div>
               <!-- Vertical Thermometer Bar -->
               <div class="w-6 h-20 rounded-full bg-slate-200 p-1 flex flex-col justify-end overflow-hidden border border-slate-300">
@@ -252,10 +254,10 @@
 
             <!-- Horizontal Temperature Scale -->
             <div class="space-y-1">
-              <div class="h-2 w-full rounded-full bg-gradient-to-l from-red-500 via-amber-400 to-emerald-500 relative">
-                <div id="tempMarker" class="absolute -top-0.5 -bottom-0.5 w-1.5 rounded-full bg-slate-900 ring-2 ring-white transition-all duration-200" style="right: 70%;"></div>
+              <div class="h-2.5 w-full rounded-full bg-gradient-to-l from-red-500 via-amber-400 to-emerald-500 relative">
+                <div id="tempMarker" class="absolute -top-0.5 -bottom-0.5 w-2 rounded-full bg-slate-900 ring-2 ring-white transition-all duration-200" style="right: 70%;"></div>
               </div>
-              <div class="flex justify-between text-[10px] font-bold text-slate-500">
+              <div class="flex justify-between text-[11px] font-extrabold text-slate-600">
                 <span>40°C (آمن)</span>
                 <span>80°C (متوسط)</span>
                 <span>120°C (خطر)</span>
@@ -263,26 +265,31 @@
             </div>
           </div>
 
-          <!-- 3 KPI Stat Boxes -->
-          <div class="grid grid-cols-3 gap-2.5">
-            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3 text-center">
-              <div class="text-[11px] text-slate-500 font-semibold">حرارة الشريحة</div>
-              <div id="kpiTemp" class="text-base sm:text-lg font-extrabold text-slate-900 mt-1 tabular-nums">43°C</div>
+          <!-- 3 KPI Stat Boxes + Bold Lifespan Footnote -->
+          <div class="space-y-2.5">
+            <div class="grid grid-cols-3 gap-2.5">
+              <div class="rounded-xl bg-slate-50 border border-slate-200 p-3 text-center">
+                <div class="text-[11px] text-slate-600 font-extrabold">حرارة الشريحة</div>
+                <div id="kpiTemp" class="text-base sm:text-lg font-black text-slate-900 mt-1 tabular-nums">43°C</div>
+              </div>
+              <div class="rounded-xl bg-slate-50 border border-slate-200 p-3 text-center">
+                <div class="text-[11px] text-slate-600 font-extrabold">كفاءة التوصيل</div>
+                <div id="kpiEff" class="text-base sm:text-lg font-black text-sky-700 mt-1 tabular-nums">95%</div>
+              </div>
+              <div class="rounded-xl bg-slate-50 border border-slate-200 p-3 text-center">
+                <div class="text-[10.5px] text-slate-600 font-extrabold leading-tight">العمر الافتراضي التقديري*</div>
+                <div id="kpiLife" class="text-sm sm:text-[15px] font-black text-emerald-700 mt-1 tabular-nums">50,000+ س*</div>
+              </div>
             </div>
-            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3 text-center">
-              <div class="text-[11px] text-slate-500 font-semibold">كفاءة التوصيل</div>
-              <div id="kpiEff" class="text-base sm:text-lg font-extrabold text-sky-700 mt-1 tabular-nums">95%</div>
-            </div>
-            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3 text-center">
-              <div class="text-[11px] text-slate-500 font-semibold">العمر الافتراضي</div>
-              <div id="kpiLife" class="text-sm sm:text-base font-extrabold text-emerald-700 mt-1 tabular-nums">50,000+ س</div>
-            </div>
+            <p class="text-[11px] font-extrabold text-amber-900 bg-amber-50 border border-amber-300 rounded-lg px-3 py-2 leading-snug">
+              *تقديري: نوع الليد وجودة المكونات الإلكترونية تفرق بشكل مباشر في العمر الفعلي.
+            </p>
           </div>
 
           <!-- Concise Engineering Verdict -->
           <div id="verdictBox" class="rounded-xl p-3.5 border-r-4 bg-emerald-50/70 border-emerald-500 border border-l-slate-200/60 border-y-slate-200/60">
-            <div class="text-[11px] font-bold text-slate-500 mb-1">التقييم الهندسي للحالة</div>
-            <p id="verdictText" class="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed"></p>
+            <div class="text-[11px] font-black text-slate-600 mb-1">التقييم الهندسي للحالة</div>
+            <p id="verdictText" class="text-xs sm:text-sm font-extrabold text-slate-900 leading-relaxed"></p>
           </div>
         </div>
       </div>
@@ -292,22 +299,22 @@
     <!-- SECTION A: KEY ENGINEERING PRINCIPLE (AIR DOES NOT COOL)            -->
     <!-- =================================================================== -->
     <section id="cooling-principle" class="space-y-4">
-      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
-        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">قاعدة التبريد الأساسية: لماذا لا يبرّد الهواء الشريحة الإلكترونية؟</h2>
-        <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-900 text-white">مبدأ هندسي أساسي</span>
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-slate-200 pb-3">
+        <h2 class="text-lg sm:text-2xl font-black text-slate-900">قاعدة التبريد الأساسية: لماذا لا يبرّد الهواء الشريحة الإلكترونية؟</h2>
+        <span class="text-xs font-black px-3 py-1 rounded-full bg-slate-900 text-white">مبدأ هندسي أساسي</span>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         <!-- Fact 1: Air does not cool heat -->
         <div class="exec-card rounded-2xl p-5 border-r-4 border-r-red-500 flex items-start gap-4">
-          <div class="w-11 h-11 rounded-xl bg-red-50 border border-red-200 flex items-center justify-center shrink-0 text-red-600">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <div class="w-12 h-12 rounded-xl bg-red-50 border-2 border-red-200 flex items-center justify-center shrink-0 text-red-600">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
               <path d="M12 9v4m0 4h.01M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
             </svg>
           </div>
           <div class="space-y-1.5">
-            <h3 class="text-sm sm:text-base font-extrabold text-slate-900">1. الهواء لا يُبرّد الحرارة</h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed font-medium">
+            <h3 class="text-base sm:text-lg font-black text-slate-900">1. الهواء لا يُبرّد الحرارة</h3>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-extrabold">
               الهواء المحيط أو المحبوس تحت الشريحة يعمل كعازل حراري ضعيف التوصيل، ولا يستطيع وحده سحب أو تبريد الحرارة المركّزة المتولدة داخل الشريحة الإلكترونية.
             </p>
           </div>
@@ -315,14 +322,14 @@
 
         <!-- Fact 2: Heat must flow down into the metal -->
         <div class="exec-card rounded-2xl p-5 border-r-4 border-r-sky-600 flex items-start gap-4">
-          <div class="w-11 h-11 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center shrink-0 text-sky-700">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <div class="w-12 h-12 rounded-xl bg-sky-50 border-2 border-sky-200 flex items-center justify-center shrink-0 text-sky-700">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
               <path d="M12 4v12m0 0-4-4m4 4 4-4M4 20h16"/>
             </svg>
           </div>
           <div class="space-y-1.5">
-            <h3 class="text-sm sm:text-base font-extrabold text-slate-900">2. ضرورة نزول الحرارة إلى المعدن</h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed font-medium">
+            <h3 class="text-base sm:text-lg font-black text-slate-900">2. ضرورة نزول الحرارة إلى المعدن</h3>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-extrabold">
               لتبريد الشريحة الإلكترونية وحمايتها من التلف، لا بد من انتقال الحرارة ونزولها مباشرةً بالتوصيل إلى اللوح المعدني ليعمل كمشتّت حراري يوزّع الحرارة على مساحة سطحية واسعة.
             </p>
           </div>
@@ -334,31 +341,31 @@
     <!-- SECTION B: THERMAL PASTE FACT + INTERACTIVE AIR-POCKET SLIDER       -->
     <!-- =================================================================== -->
     <section id="thermal-paste" class="space-y-5">
-      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
-        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">حقيقة المعجون الحراري (مُوصّل ومُبرّد وليس عازلاً)</h2>
-        <span class="text-xs font-semibold text-slate-500">تصحيح المفهوم الفني</span>
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-slate-200 pb-3">
+        <h2 class="text-lg sm:text-2xl font-black text-slate-900">حقيقة المعجون الحراري (مُوصّل ومُبرّد وليس عازلاً)</h2>
+        <span class="text-xs font-extrabold text-slate-600">تصحيح المفهوم الفني</span>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
         <!-- 2 Concise Cards (7 cols) -->
         <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div class="exec-card rounded-2xl p-5 border-t-4 border-t-red-500 space-y-2.5">
-            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-red-700 bg-red-50 px-2.5 py-1 rounded-lg border border-red-200">
+            <div class="inline-flex items-center gap-1.5 text-xs font-black text-red-700 bg-red-50 px-3 py-1 rounded-lg border border-red-200">
               <span>✕</span>
               <span>المفهوم الخاطئ الشائع</span>
             </div>
-            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
-              الاعتقاد بأن المعجون الحراري مادة <strong>عازلة</strong> تمنع انتقال الحرارة أو أن التثبيت المباشر بدون معجون يحقق تلامساً كاملاً بين المعدن والشريحة.
+            <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-extrabold">
+              الاعتقاد بأن المعجون الحراري مادة <strong class="font-black text-red-700">عازلة</strong> تمنع انتقال الحرارة أو أن التثبيت المباشر بدون معجون يحقق تلامساً كاملاً بين المعدن والشريحة.
             </p>
           </div>
 
           <div class="exec-card rounded-2xl p-5 border-t-4 border-t-emerald-500 space-y-2.5">
-            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+            <div class="inline-flex items-center gap-1.5 text-xs font-black text-emerald-700 bg-emerald-50 px-3 py-1 rounded-lg border border-emerald-200">
               <span>✓</span>
               <span>الحقيقة الهندسية</span>
             </div>
-            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
-              المعجون الحراري <strong>موصل حراري ومُبرّد وليس عازلاً</strong>؛ وظيفته طرد الهواء المحبوس من الفجوات المجهرية وإنشاء مسار مباشر لنزول الحرارة إلى اللوح المعدني.
+            <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-extrabold">
+              المعجون الحراري <strong class="font-black text-emerald-700">موصل حراري ومُبرّد وليس عازلاً</strong>؛ وظيفته طرد الهواء المحبوس من الفجوات المجهرية وإنشاء مسار مباشر لنزول الحرارة إلى اللوح المعدني.
             </p>
           </div>
         </div>
@@ -366,8 +373,8 @@
         <!-- Interactive Air-Pocket Elimination Slider (5 cols) -->
         <div class="lg:col-span-5 exec-card rounded-2xl p-5 flex flex-col justify-between gap-3">
           <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-extrabold text-slate-900">تأثير المعجون على طرد الجيوب الهوائية</span>
-            <span id="pastePercentBadge" class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 tabular-nums">تغطية 100%</span>
+            <span class="text-xs sm:text-sm font-black text-slate-900">تأثير المعجون على طرد الجيوب الهوائية</span>
+            <span id="pastePercentBadge" class="text-xs font-black px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 tabular-nums">تغطية 100%</span>
           </div>
 
           <div class="rounded-xl overflow-hidden bg-slate-950 border border-slate-800">
@@ -376,7 +383,7 @@
 
           <div class="space-y-1.5">
             <input id="pasteSlider" type="range" min="0" max="100" value="100" class="exec-range w-full" />
-            <div class="flex justify-between text-[11px] font-bold text-slate-500">
+            <div class="flex justify-between text-[11px] font-extrabold text-slate-600">
               <span>بدون معجون (جيوب هوائية عازلة)</span>
               <span>تغطية كاملة (تلامس حراري 100%)</span>
             </div>
@@ -389,9 +396,9 @@
     <!-- SECTION C: HEAT DISSIPATION PATH & ALUMINUM VS. STEEL RACE          -->
     <!-- =================================================================== -->
     <section id="materials" class="space-y-5">
-      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
-        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">مسار تشتيت الحرارة ومقارنة الألومنيوم مقابل الصاج</h2>
-        <button id="btnStartRace" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white hover:bg-slate-800 active:scale-95 transition shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-slate-200 pb-3">
+        <h2 class="text-lg sm:text-2xl font-black text-slate-900">مسار تشتيت الحرارة ومقارنة الألومنيوم مقابل الصاج</h2>
+        <button id="btnStartRace" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-black bg-slate-900 text-white hover:bg-slate-800 active:scale-95 transition shadow-sm">
           <span>▶</span>
           <span>تشغيل اختبار التوصيل الحراري</span>
         </button>
@@ -399,48 +406,48 @@
 
       <!-- Animated Step-by-Step Heat Flow Pathway -->
       <div class="exec-card rounded-2xl p-5 space-y-4">
-        <div class="text-xs font-bold text-slate-500">مسار انتقال وتشتيت الحرارة بالتوصيل</div>
+        <div class="text-xs sm:text-sm font-black text-slate-600">مسار انتقال وتشتيت الحرارة بالتوصيل</div>
         <div class="grid grid-cols-1 md:grid-cols-5 items-center gap-3">
           <!-- Step 1 -->
-          <div class="rounded-xl bg-amber-50 border border-amber-200 p-4 text-center">
-            <div class="text-xs sm:text-sm font-extrabold text-amber-900">الشريحة الإلكترونية</div>
-            <div class="text-[11px] text-amber-700 font-semibold mt-1">مصدر الحرارة المركّزة</div>
+          <div class="rounded-xl bg-amber-50 border-2 border-amber-200 p-4 text-center">
+            <div class="text-sm sm:text-base font-black text-amber-950">الشريحة الإلكترونية</div>
+            <div class="text-xs text-amber-800 font-extrabold mt-1">مصدر الحرارة المركّزة</div>
           </div>
 
           <!-- Animated Flow Arrow 1 -->
           <div class="hidden md:flex items-center justify-center relative h-6">
-            <div class="w-full h-0.5 bg-slate-200"></div>
-            <span class="absolute w-2.5 h-2.5 rounded-full bg-amber-500 flow-dot-1"></span>
-            <span class="absolute w-2.5 h-2.5 rounded-full bg-sky-500 flow-dot-2"></span>
-            <span class="absolute left-0 text-slate-400 text-xs font-bold">◀</span>
+            <div class="w-full h-1 bg-slate-200 rounded-full"></div>
+            <span class="absolute w-3 h-3 rounded-full bg-amber-500 flow-dot-1"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-sky-500 flow-dot-2"></span>
+            <span class="absolute left-0 text-slate-500 text-xs font-black">◀</span>
           </div>
 
           <!-- Step 2 -->
-          <div class="rounded-xl bg-slate-100 border border-slate-300 p-4 text-center">
-            <div class="text-xs sm:text-sm font-extrabold text-slate-900">المعجون الحراري</div>
-            <div class="text-[11px] text-slate-600 font-semibold mt-1">طرد الهواء ونقل الحرارة للأسفل</div>
+          <div class="rounded-xl bg-slate-100 border-2 border-slate-300 p-4 text-center">
+            <div class="text-sm sm:text-base font-black text-slate-950">المعجون الحراري</div>
+            <div class="text-xs text-slate-700 font-extrabold mt-1">طرد الهواء ونقل الحرارة للأسفل</div>
           </div>
 
           <!-- Animated Flow Arrow 2 -->
           <div class="hidden md:flex items-center justify-center relative h-6">
-            <div class="w-full h-0.5 bg-slate-200"></div>
-            <span class="absolute w-2.5 h-2.5 rounded-full bg-sky-500 flow-dot-2"></span>
-            <span class="absolute w-2.5 h-2.5 rounded-full bg-emerald-500 flow-dot-3"></span>
-            <span class="absolute left-0 text-slate-400 text-xs font-bold">◀</span>
+            <div class="w-full h-1 bg-slate-200 rounded-full"></div>
+            <span class="absolute w-3 h-3 rounded-full bg-sky-500 flow-dot-2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-emerald-500 flow-dot-3"></span>
+            <span class="absolute left-0 text-slate-500 text-xs font-black">◀</span>
           </div>
 
           <!-- Step 3 -->
-          <div class="rounded-xl bg-sky-50 border border-sky-200 p-4 text-center">
-            <div class="text-xs sm:text-sm font-extrabold text-sky-900">اللوح المعدني</div>
-            <div class="text-[11px] text-sky-700 font-semibold mt-1">تشتيت الحرارة وتبريد الشريحة</div>
+          <div class="rounded-xl bg-sky-50 border-2 border-sky-200 p-4 text-center">
+            <div class="text-sm sm:text-base font-black text-sky-950">اللوح المعدني</div>
+            <div class="text-xs text-sky-800 font-extrabold mt-1">تشتيت الحرارة وتبريد الشريحة</div>
           </div>
         </div>
       </div>
 
       <!-- Interactive Live Thermal Spread Race -->
       <div class="exec-card rounded-2xl p-4 sm:p-5 space-y-3">
-        <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 font-bold">
-          <span>اختبار سرعة انتشار الحرارة: الألومنيوم مقابل الصاج الحديدي</span>
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-black">
+          <span class="text-slate-800">اختبار سرعة انتشار الحرارة: الألومنيوم مقابل الصاج الحديدي</span>
           <span class="text-sky-700">الألومنيوم يشتّت الحرارة أسرع بـ ~4 أضعاف الصاج</span>
         </div>
         <div class="rounded-xl overflow-hidden bg-slate-950 border border-slate-800">
@@ -450,67 +457,122 @@
     </section>
 
     <!-- =================================================================== -->
+    <!-- SECTION: LED TYPE & ELECTRONIC COMPONENT QUALITY (PROMINENT BANNER) -->
+    <!-- =================================================================== -->
+    <section id="component-quality" class="space-y-4">
+      <div class="rounded-2xl bg-slate-900 border-r-[6px] border-r-amber-400 border border-slate-800 shadow-xl p-6 sm:p-8 text-white space-y-5">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="inline-flex items-center gap-1.5 text-xs font-black px-3 py-1 rounded-full bg-amber-400 text-slate-950">
+            <span>★</span>
+            <span>عامل حاسم في العمر الافتراضي</span>
+          </span>
+        </div>
+
+        <h2 class="text-xl sm:text-3xl font-black text-amber-300 leading-snug">
+          نوع الليد وجودة المكونات الإلكترونية تفرق بشكل مباشر في عمر الليد
+        </h2>
+
+        <p class="text-sm sm:text-base font-extrabold text-slate-100 leading-relaxed max-w-5xl">
+          إلى جانب طريقة التركيب والتبريد بالمعجون الحراري والمعدن، يُعدّ نوع شريحة الليد وجودة المكونات الإلكترونية (مثل دائرة التشغيل Driver، الخامات الداخلية، وموثوقية التصنيع) عاملاً حاسماً يؤثر مباشرةً في العمر الافتراضي الفعلي وثبات شدة الإضاءة.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+          <!-- Sub-card 1 -->
+          <div class="rounded-xl bg-slate-800 border border-slate-700 p-4 space-y-1.5">
+            <h3 class="text-sm sm:text-base font-black text-amber-300">نوع شريحة الليد (LED Chip)</h3>
+            <p class="text-xs sm:text-sm font-extrabold text-slate-200 leading-relaxed">
+              كفاءة التحويل الضوئي ومقاومة الحرارة تختلف جذرياً بين الفئات والشركات المصنّعة.
+            </p>
+          </div>
+
+          <!-- Sub-card 2 -->
+          <div class="rounded-xl bg-slate-800 border border-slate-700 p-4 space-y-1.5">
+            <h3 class="text-sm sm:text-base font-black text-amber-300">جودة المكونات الإلكترونية</h3>
+            <p class="text-xs sm:text-sm font-extrabold text-slate-200 leading-relaxed">
+              استقرار دائرة القيادة (Driver) والمكثفات والمقاومات يحمي الوحدة من الأعطال المبكرة.
+            </p>
+          </div>
+
+          <!-- Sub-card 3 -->
+          <div class="rounded-xl bg-slate-800 border border-slate-700 p-4 space-y-1.5">
+            <h3 class="text-sm sm:text-base font-black text-emerald-300">المعادلة العملية لأطول عمر</h3>
+            <p class="text-xs sm:text-sm font-extrabold text-slate-200 leading-relaxed">
+              مكونات عالية الجودة + تركيب مباشر بالمعجون الحراري + قاعدة ألومنيوم مناسبة.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
     <!-- SECTION D: EXECUTIVE COMPARISON TABLE & RECOMMENDATION              -->
     <!-- =================================================================== -->
     <section id="executive-table" class="space-y-5">
-      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
-        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">جدول المقارنة التنفيذي والتوصية الهندسية</h2>
-        <span class="text-xs font-semibold text-slate-500">ملخص اتخاذ القرار</span>
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-slate-200 pb-3">
+        <h2 class="text-lg sm:text-2xl font-black text-slate-900">جدول المقارنة التنفيذي والتوصية الهندسية</h2>
+        <span class="text-xs font-extrabold text-slate-600">ملخص اتخاذ القرار</span>
       </div>
 
-      <div class="exec-card rounded-2xl overflow-hidden">
-        <div class="overflow-x-auto">
-          <table class="w-full text-right border-collapse text-xs sm:text-sm">
-            <thead>
-              <tr class="bg-slate-50 border-b border-slate-200 text-slate-600">
-                <th class="p-4 font-bold">طريقة التركيب</th>
-                <th class="p-4 font-bold">وجود هواء عازل</th>
-                <th class="p-4 font-bold">نزول الحرارة إلى المعدن</th>
-                <th class="p-4 font-bold">درجة حرارة الشريحة</th>
-                <th class="p-4 font-bold">العمر الافتراضي المقدر</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-100">
-              <tr>
-                <td class="p-4 font-bold text-slate-900">1. التركيب المرتفع (فراغ هواء)</td>
-                <td class="p-4 text-red-700 font-semibold">نعم — فراغ هوائي كامل</td>
-                <td class="p-4 text-red-700 font-semibold">معدوم تقريباً (انحباس حراري)</td>
-                <td class="p-4 font-extrabold text-red-600 tabular-nums">115°C – 122°C (خطر)</td>
-                <td class="p-4 text-red-700 font-bold">&lt; 1,500 ساعة</td>
-              </tr>
-              <tr>
-                <td class="p-4 font-bold text-slate-900">2. التركيب المباشر بدون معجون</td>
-                <td class="p-4 text-amber-700 font-semibold">نعم — جيوب هوائية مجهرية</td>
-                <td class="p-4 text-amber-700 font-semibold">جزئي ومحدود</td>
-                <td class="p-4 font-extrabold text-amber-600 tabular-nums">76°C – 92°C (متوسط)</td>
-                <td class="p-4 text-amber-700 font-bold">~ 18,000 ساعة</td>
-              </tr>
-              <tr class="bg-emerald-50/40">
-                <td class="p-4 font-extrabold text-emerald-900">3. التركيب المباشر مع المعجون الحراري</td>
-                <td class="p-4 text-emerald-700 font-bold">لا — طرد كامل للهواء (0%)</td>
-                <td class="p-4 text-emerald-700 font-bold">سريع ومباشر ومتجانس</td>
-                <td class="p-4 font-extrabold text-emerald-700 tabular-nums">43°C – 58°C (آمن)</td>
-                <td class="p-4 text-emerald-800 font-extrabold">50,000+ ساعة</td>
-              </tr>
-            </tbody>
-          </table>
+      <div class="space-y-3">
+        <div class="exec-card rounded-2xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-right border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-slate-100 border-b-2 border-slate-200 text-slate-800">
+                  <th class="p-4 font-black">طريقة التركيب</th>
+                  <th class="p-4 font-black">وجود هواء عازل</th>
+                  <th class="p-4 font-black">نزول الحرارة إلى المعدن</th>
+                  <th class="p-4 font-black">درجة حرارة الشريحة</th>
+                  <th class="p-4 font-black">العمر الافتراضي التقديري*</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-4 font-black text-slate-900">1. التركيب المرتفع (فراغ هواء)</td>
+                  <td class="p-4 text-red-700 font-extrabold">نعم — فراغ هوائي كامل</td>
+                  <td class="p-4 text-red-700 font-extrabold">معدوم تقريباً (انحباس حراري)</td>
+                  <td class="p-4 font-black text-red-600 tabular-nums">115°C – 122°C (خطر)</td>
+                  <td class="p-4 text-red-700 font-black">&lt; 1,500 ساعة*</td>
+                </tr>
+                <tr>
+                  <td class="p-4 font-black text-slate-900">2. التركيب المباشر بدون معجون</td>
+                  <td class="p-4 text-amber-700 font-extrabold">نعم — جيوب هوائية مجهرية</td>
+                  <td class="p-4 text-amber-700 font-extrabold">جزئي ومحدود</td>
+                  <td class="p-4 font-black text-amber-600 tabular-nums">76°C – 92°C (متوسط)</td>
+                  <td class="p-4 text-amber-700 font-black">~ 18,000 ساعة*</td>
+                </tr>
+                <tr class="bg-emerald-50/50">
+                  <td class="p-4 font-black text-emerald-950">3. التركيب المباشر مع المعجون الحراري</td>
+                  <td class="p-4 text-emerald-800 font-black">لا — طرد كامل للهواء (0%)</td>
+                  <td class="p-4 text-emerald-800 font-black">سريع ومباشر ومتجانس</td>
+                  <td class="p-4 font-black text-emerald-800 tabular-nums">43°C – 58°C (آمن)</td>
+                  <td class="p-4 text-emerald-900 font-black">50,000+ ساعة*</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Prominent Bold Footnote Bar -->
+        <div class="rounded-xl bg-amber-50 border-2 border-amber-300 px-4 py-3 text-slate-900 text-xs sm:text-sm font-extrabold leading-relaxed">
+          * تنويه هندسي: القيم المعروضة للعمر الافتراضي تقريبية وتفترض ثبات مواصفات الوحدة؛ حيث إن نوع الليد وجودة المكونات الإلكترونية تفرق بشكل أساسي ومباشر في العمر الفعلي.
         </div>
       </div>
 
-      <!-- Concise 2-Line Formal Engineering Recommendation -->
-      <div class="exec-card rounded-2xl p-5 border-r-4 border-r-emerald-600 bg-emerald-50/30">
-        <div class="text-xs font-extrabold text-emerald-800 mb-1.5">التوصية الهندسية المعتمدة</div>
-        <p class="text-xs sm:text-sm font-bold text-slate-800 leading-relaxed">
-          لضمان تبريد الشريحة الإلكترونية وتحقيق أعلى عمر تشغيلي لوحدات LED COB، يُوصى باعتماد التركيب المباشر باستخدام طبقة رقيقة ومتساوية من المعجون الحراري لطرد الهواء العازل وضمان نزول الحرارة مباشرة إلى القاعدة المعدنية. كما يُفضّل استخدام الألومنيوم بدلاً من الصاج الحديدي لتفوقه بأربعة أضعاف في سرعة تشتيت الحرارة.
+      <!-- Concise Formal Bold Engineering Recommendation -->
+      <div class="exec-card rounded-2xl p-5 border-r-[6px] border-r-emerald-600 bg-emerald-50/40">
+        <div class="text-xs sm:text-sm font-black text-emerald-900 mb-1.5">التوصية الهندسية المعتمدة</div>
+        <p class="text-xs sm:text-sm font-extrabold text-slate-900 leading-relaxed">
+          لضمان أطول عمر تشغيلي وثبات الإضاءة لوحدات LED COB، يُوصى بالجمع بين التركيب المباشر باستخدام طبقة رقيقة ومتساوية من المعجون الحراري على قاعدة من الألومنيوم، وبين اختيار شريحة ليد عالية الجودة ومكونات إلكترونية موثوقة.
         </p>
       </div>
     </section>
 
   </main>
 
-  <!-- Minimal Footer -->
-  <footer class="mt-8 border-t border-slate-200 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-center text-xs font-semibold text-slate-500">
+  <!-- Minimal Bold Footer -->
+  <footer class="mt-8 border-t-2 border-slate-200 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-center text-xs sm:text-sm font-extrabold text-slate-600">
       نظام محاكاة الإدارة الحرارية لوحدات LED COB — عرض هندسي تنفيذي
     </div>
   </footer>
@@ -544,48 +606,48 @@
       const MODES = {
         elevated: {
           statusText: '✕ غير مناسب — انحباس حراري حرج داخل الشريحة',
-          statusClass: 'bg-red-500/20 border-red-400/60 text-red-200',
+          statusClass: 'bg-red-500/20 border-red-400/70 text-red-100',
           tempAlu: 116,
           tempSaj: 122,
           effAlu: 14,
           effSaj: 11,
-          life: '< 1,500 س',
+          life: '< 1,500 س*',
           verdict: 'الهواء عازل حراري لا يبرّد الشريحة؛ غياب التلامس مع المعدن يمنع نزول الحرارة ويؤدي إلى الوميض والتلف السريع.',
           verdictStyle: 'bg-red-50/70 border-red-500',
           microCaption: 'فراغ هوائي واسع يفصل الشريحة عن المعدن ويمنع انتقال الحرارة بالتوصيل.'
         },
         direct: {
           statusText: '▲ أداء متوسط — جيوب هوائية مجهرية تعيق التوصيل',
-          statusClass: 'bg-amber-500/20 border-amber-400/60 text-amber-200',
+          statusClass: 'bg-amber-500/20 border-amber-400/70 text-amber-100',
           tempAlu: 76,
           tempSaj: 92,
           effAlu: 58,
           effSaj: 42,
-          life: '18,000 س',
+          life: '~ 18,000 س*',
           verdict: 'التلامس المباشر ينقل جزءاً من الحرارة إلى المعدن، بينما تحبس الجيوب الهوائية المجهرية جزءاً مؤثراً يرفع حرارة الشريحة.',
           verdictStyle: 'bg-amber-50/70 border-amber-500',
           microCaption: 'خشونة السطحين غير المرئية تخلق جيوباً هوائية مجهرية تقلل مساحة التلامس الفعلي.'
         },
         optimal: {
           statusText: '✓ الأداء المثالي — نزول وتشتيت حراري متكامل',
-          statusClass: 'bg-emerald-500/20 border-emerald-400/60 text-emerald-200',
+          statusClass: 'bg-emerald-500/20 border-emerald-400/70 text-emerald-100',
           tempAlu: 43,
           tempSaj: 58,
           effAlu: 95,
           effSaj: 72,
-          life: '50,000+ س',
+          life: '50,000+ س*',
           verdict: 'المعجون الحراري يطرد الهواء بالكامل وينقل الحرارة مباشرةً إلى اللوح المعدني لتشتيتها، مما يحقق أعلى استقرار وأطول عمر.',
           verdictStyle: 'bg-emerald-50/70 border-emerald-500',
           microCaption: 'طبقة المعجون الحراري الرمادي تملأ 100% من الفجوات المجهرية دون أي هواء عازل.'
         },
         compare: {
           statusText: 'مقارنة متزامنة للحالات الثلاث',
-          statusClass: 'bg-sky-500/20 border-sky-400/60 text-sky-200',
+          statusClass: 'bg-sky-500/20 border-sky-400/70 text-sky-100',
           tempAlu: 43,
           tempSaj: 58,
           effAlu: 95,
           effSaj: 72,
-          life: '50,000+ س',
+          life: '50,000+ س*',
           verdict: 'توضح المقارنة المتزامنة أن الحالة الثالثة (التركيب المباشر مع المعجون الحراري) هي الحل الهندسي الأمثل لتبريد الشريحة.',
           verdictStyle: 'bg-sky-50/70 border-sky-500',
           microCaption: 'اختر حالة محددة (1 أو 2 أو 3) لفحص سطح التلامس بالمقطع الميكروسكوبي.'
@@ -593,7 +655,7 @@
       };
 
       // ===================================================================
-      // 2. CANVAS SETUP & RESPONSIVE SIZING
+      // 2. CANVAS SETUP & RESPONSIVE HiDPI SIZING
       // ===================================================================
       const simCanvas = document.getElementById('simCanvas');
       const simCtx = simCanvas.getContext('2d');
@@ -650,12 +712,12 @@
         const btnSaj = document.getElementById('btnSaj');
         const vpMat = document.getElementById('viewportMaterial');
         if (state.metal === 'aluminum') {
-          btnAlu.className = 'px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-slate-900 text-white shadow-sm';
-          btnSaj.className = 'px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-600 hover:text-slate-900';
+          btnAlu.className = 'px-3.5 py-1.5 rounded-lg text-xs font-black transition-all bg-slate-900 text-white shadow-sm';
+          btnSaj.className = 'px-3.5 py-1.5 rounded-lg text-xs font-black transition-all text-slate-700 hover:text-slate-950';
           vpMat.textContent = 'اللوح المعدني: الألومنيوم (205 W/m·K)';
         } else {
-          btnSaj.className = 'px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-slate-900 text-white shadow-sm';
-          btnAlu.className = 'px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-600 hover:text-slate-900';
+          btnSaj.className = 'px-3.5 py-1.5 rounded-lg text-xs font-black transition-all bg-slate-900 text-white shadow-sm';
+          btnAlu.className = 'px-3.5 py-1.5 rounded-lg text-xs font-black transition-all text-slate-700 hover:text-slate-950';
           vpMat.textContent = 'اللوح المعدني: الصاج الحديدي (50 W/m·K)';
         }
 
@@ -666,7 +728,7 @@
         // Status badge & Mode 1 on-canvas note
         const vpStatus = document.getElementById('viewportStatus');
         vpStatus.textContent = cfg.statusText;
-        vpStatus.className = `absolute top-3 right-3 z-10 px-3 py-1 rounded-lg text-xs font-bold border backdrop-blur-md ${cfg.statusClass}`;
+        vpStatus.className = `absolute top-3 right-3 z-10 px-3 py-1.5 rounded-lg text-xs font-black border backdrop-blur-md ${cfg.statusClass}`;
 
         document.getElementById('mode1Note').classList.toggle('hidden', state.mode !== 'elevated');
 
@@ -693,20 +755,20 @@
         tempMarker.style.right = (100 - pct) + '%';
 
         if (temp >= 95) {
-          tempReadout.className = 'text-4xl font-extrabold tracking-tight tabular-nums text-red-600';
+          tempReadout.className = 'text-5xl font-black tracking-tight tabular-nums text-red-600';
           thermoBar.className = 'w-full rounded-full transition-all duration-150 bg-red-500';
           tempZoneBadge.textContent = 'منطقة خطر';
-          tempZoneBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200';
+          tempZoneBadge.className = 'text-[11px] font-black px-2.5 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200';
         } else if (temp >= 65) {
-          tempReadout.className = 'text-4xl font-extrabold tracking-tight tabular-nums text-amber-600';
+          tempReadout.className = 'text-5xl font-black tracking-tight tabular-nums text-amber-600';
           thermoBar.className = 'w-full rounded-full transition-all duration-150 bg-amber-500';
           tempZoneBadge.textContent = 'حرارة متوسطة';
-          tempZoneBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200';
+          tempZoneBadge.className = 'text-[11px] font-black px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200';
         } else {
-          tempReadout.className = 'text-4xl font-extrabold tracking-tight tabular-nums text-emerald-600';
+          tempReadout.className = 'text-5xl font-black tracking-tight tabular-nums text-emerald-600';
           thermoBar.className = 'w-full rounded-full transition-all duration-150 bg-emerald-500';
           tempZoneBadge.textContent = 'منطقة آمنة';
-          tempZoneBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200';
+          tempZoneBadge.className = 'text-[11px] font-black px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200';
         }
       }
 
@@ -739,8 +801,8 @@
         state.microOpen = val;
         document.getElementById('microOverlay').classList.toggle('hidden', !val);
         document.getElementById('microDot').className = val
-          ? 'w-2 h-2 rounded-full bg-sky-500'
-          : 'w-2 h-2 rounded-full bg-slate-300';
+          ? 'w-2.5 h-2.5 rounded-full bg-sky-500'
+          : 'w-2.5 h-2.5 rounded-full bg-slate-300';
         if (val) resizeCanvas(microCanvas);
       }
 
@@ -758,11 +820,11 @@
         const badge = document.getElementById('pastePercentBadge');
         badge.textContent = `تغطية ${state.pasteCoverage}%`;
         if (state.pasteCoverage >= 80) {
-          badge.className = 'text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 tabular-nums';
+          badge.className = 'text-xs font-black px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 tabular-nums';
         } else if (state.pasteCoverage >= 40) {
-          badge.className = 'text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200 tabular-nums';
+          badge.className = 'text-xs font-black px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200 tabular-nums';
         } else {
-          badge.className = 'text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 tabular-nums';
+          badge.className = 'text-xs font-black px-2.5 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 tabular-nums';
         }
       });
 
@@ -961,16 +1023,16 @@
             ctx.fillRect(sx - 6.5 * scale, sheetY - 6 * scale, 13 * scale, 6 * scale);
           });
 
-          // Air gap zone highlight + blocked-heat indicator
+          // Air gap zone highlight + blocked-heat indicator (bold typography)
           ctx.save();
           ctx.fillStyle = 'rgba(239, 68, 68, 0.14)';
           ctx.fillRect(cx - 54 * scale, ledBottomY + 2, 108 * scale, gapH - 4);
-          ctx.strokeStyle = 'rgba(248, 113, 113, 0.45)';
+          ctx.strokeStyle = 'rgba(248, 113, 113, 0.5)';
           ctx.setLineDash([4, 3]);
           ctx.strokeRect(cx - 54 * scale, ledBottomY + 2, 108 * scale, gapH - 4);
           ctx.setLineDash([]);
-          ctx.fillStyle = '#fca5a5';
-          ctx.font = `700 ${Math.max(10, 11.5 * scale)}px "Cairo"`;
+          ctx.fillStyle = '#fecaca';
+          ctx.font = `900 ${Math.max(11, 12.5 * scale)}px "Cairo"`;
           ctx.textAlign = 'center';
           ctx.fillText('فراغ هوائي عازل (يمنع نزول الحرارة)', cx, ledBottomY + gapH / 2 + 4 * scale);
           ctx.restore();
@@ -1099,7 +1161,7 @@
             if (item.key === 'optimal') {
               simCtx.save();
               simCtx.fillStyle = 'rgba(16, 185, 129, 0.07)';
-              simCtx.strokeStyle = 'rgba(52, 211, 153, 0.35)';
+              simCtx.strokeStyle = 'rgba(52, 211, 153, 0.4)';
               simCtx.lineWidth = 1.5;
               simCtx.beginPath();
               simCtx.roundRect(colW * idx + 6, 46, colW - 12, h - 54, 10);
@@ -1113,11 +1175,11 @@
             const tVal = calcTempFor(item.key);
             simCtx.save();
             simCtx.textAlign = 'center';
-            simCtx.font = `700 ${Math.max(11, Math.min(13, w / 52))}px "Cairo"`;
-            simCtx.fillStyle = '#e2e8f0';
+            simCtx.font = `900 ${Math.max(12, Math.min(14.5, w / 48))}px "Cairo"`;
+            simCtx.fillStyle = '#f8fafc';
             simCtx.fillText(item.title, cx, h - 42);
             simCtx.fillStyle = item.color;
-            simCtx.fillText(`${item.badge} (${tVal}°C)`, cx, h - 20);
+            simCtx.fillText(`${item.badge} (${tVal}°C)`, cx, h - 19);
             simCtx.restore();
           });
         } else {
@@ -1176,7 +1238,7 @@
           microCtx.fillStyle = 'rgba(239, 68, 68, 0.28)';
           microCtx.fillRect(0, topBase + 2, w, botBase - topBase - 4);
           microCtx.fillStyle = '#fecaca';
-          microCtx.font = '700 10.5px "Cairo"';
+          microCtx.font = '900 12px "Cairo"';
           microCtx.textAlign = 'center';
           microCtx.fillText(activeMode === 'elevated' ? 'فراغ هوائي عازل' : 'جيوب هوائية مجهرية', w / 2, midY + 4);
         }
@@ -1234,8 +1296,8 @@
           pasteSliderCtx.fill();
         }
 
-        // Labels
-        pasteSliderCtx.font = '700 10.5px "Cairo"';
+        // Bold Labels
+        pasteSliderCtx.font = '900 12px "Cairo"';
         pasteSliderCtx.textAlign = 'center';
         if (state.pasteCoverage < 35) {
           pasteSliderCtx.fillStyle = '#fecaca';
@@ -1262,8 +1324,8 @@
         const barH = 34;
 
         function drawBar(y, label, progress, isAlu) {
-          raceCtx.fillStyle = '#e2e8f0';
-          raceCtx.font = '700 12px "Cairo"';
+          raceCtx.fillStyle = '#f8fafc';
+          raceCtx.font = '900 13.5px "Cairo"';
           raceCtx.textAlign = 'right';
           raceCtx.fillText(label, w - padX, y - 9);
 
@@ -1300,9 +1362,9 @@
           raceCtx.fillRect(cx - 9, y - 6.5, 18, 3.5);
 
           raceCtx.fillStyle = '#ffffff';
-          raceCtx.font = '700 11.5px "Cairo"';
+          raceCtx.font = '900 13px "Cairo"';
           raceCtx.textAlign = 'left';
-          raceCtx.fillText(`نسبة الانتشار: ${Math.round(progress * 100)}%`, padX + 10, y + 21);
+          raceCtx.fillText(`نسبة الانتشار: ${Math.round(progress * 100)}%`, padX + 10, y + 22);
         }
 
         drawBar(h * 0.28, 'الألومنيوم (205 W/m·K) — انتشار سريع ومتجانس', state.raceAlu, true);
